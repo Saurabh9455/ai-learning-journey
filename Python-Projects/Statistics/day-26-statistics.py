@@ -14,3 +14,4 @@ sizes = ["M","L","M","S","M"]
 
 print(mode(sizes)) # Most Frequent
 
+print(np.var(marks))
