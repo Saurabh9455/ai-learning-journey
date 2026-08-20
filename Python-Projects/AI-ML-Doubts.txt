@@ -36,4 +36,14 @@ AI/ML Doubts
 17) DecisionTreeClassifier(
                             min_samples_leaf=2
                           ) --> Every leaf must contain at least 2 samples, This avoids creating leaves that represent only one training example.
-18) 
+18) Ensemble Learning -> Ensemble Learning combines multiple models to make one stronger model.
+19) Random Forest -> A collection of many Decision Trees trained on different samples of the data and different subsets of features.
+20) Bias -> Error caused by making the model too simple.
+21) Variance -> Error caused by making the model too sensitive to training data.
+22) Out-of-Bag (OOB) Error -> Each tree receives a random sample with replacement., That means:Some rows are not selected.
+23) Cross Validation -> One train-test split may be lucky or unlucky., Cross Validation provides a more reliable estimate of performance.
+24) SVM -> Support Vector Machines,SVM doesn't simply separate data—it finds the best possible boundary between classes.
+25) Hyperplane -> A Hyperplane is the boundary that separates different classes.
+26) Margin -> The distance between the separating boundary and the closest training points.
+27) Support Vectors -> The training points closest to the decision boundary.
+28) 
