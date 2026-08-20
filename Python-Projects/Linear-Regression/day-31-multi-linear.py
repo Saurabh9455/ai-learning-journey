@@ -4,24 +4,24 @@ from sklearn.model_selection import train_test_split
 
 from sklearn.linear_model import LinearRegression
 
-from sklearn.metrics import (
-    mean_absolute_error,
-    mean_squared_error,
-    r2_score
-)
-
-import numpy as np
-
 data = {
-    "StudyHours":[1,2,3,4,5],
-    "Marks":[35,45,58,70,82]
+    "Experience":[1,2,3,5,7],
+    "Education":[16,16,17,18,18],
+    "Projects":[2,3,5,8,10],
+    "Salary":[30000,42000,60000,90000,130000]
 }
 
 df = pd.DataFrame(data)
 
-X = df[["StudyHours"]]
+X = df[
+    [
+        "Experience",
+        "Education",
+        "Projects"
+    ]
+]
 
-y = df["Marks"]
+y = df["Salary"]
 
 X_train, X_test, y_train, y_test = train_test_split(
     X,
@@ -32,21 +32,21 @@ X_train, X_test, y_train, y_test = train_test_split(
 
 model = LinearRegression()
 
-model.fit(X_train, y_train)
-
-predictions = model.predict(X_test)
-
-print("MAE:",
-      mean_absolute_error(y_test,predictions))
-
-mse = mean_squared_error(
-    y_test,
-    predictions
+model.fit(
+    X_train,
+    y_train
 )
 
-print("MSE:",mse)
+print("Coefficients:")
 
-print("RMSE:",np.sqrt(mse))
+print(model.coef_)
 
-print("R2:",
-      r2_score(y_test,predictions))
+print("Intercept:")
+
+print(model.intercept_)
+
+prediction = model.predict(
+    [[6,17,9]]
+)
+
+print(prediction)
