@@ -1,0 +1,25 @@
+AI/ML Doubts
+
+1) What is r2_score, 
+2) Sigmoid Function -> Linear Regression cannot guarantee this.
+                        So scientists designed a mathematical function that compresses every value into the range 0 to 1.
+                        That function is called the Sigmoid Function.
+                        
+3) Decision Boundary -> The threshold (0.5 by default) is called the Decision Boundary.
+4) The Confusion Matrix -> A Confusion Matrix is a table that compares:Actual Results and Predicted Results
+5) F1-Score -> is high only when both Precision and Recall are high.
+6) support -> How many actual samples belong to each class.
+7) ✅ Why Accuracy is not always enough
+✅ How to interpret a Confusion Matrix
+✅ The meanings of TP, TN, FP, and FN
+✅ When to use Precision, Recall, and F1-Score
+✅ How to generate and interpret a Classification Report
+✅ Why evaluation metrics should be chosen based on the real-world problem, not just the algorithm
+
+8) ROC Curve -> Receiver Operating Characteristic
+9) AUC (Area Under the Curve) -> How well the model separates the two classes across all thresholds.
+10) When Should We Use ROC-AUC -> ROC-AUC is especially useful when:
+        - Comparing multiple classification models.
+        - Studying performance across different thresholds.
+        - The costs of false positives and false negatives vary.
+        However, on highly imbalanced datasets, Precision-Recall Curves are often more informative because they focus on the positive class. We'll study those in a later lesson.
