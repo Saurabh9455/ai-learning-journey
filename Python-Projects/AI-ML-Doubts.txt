@@ -23,3 +23,17 @@ AI/ML Doubts
         - Studying performance across different thresholds.
         - The costs of false positives and false negatives vary.
         However, on highly imbalanced datasets, Precision-Recall Curves are often more informative because they focus on the positive class. We'll study those in a later lesson.
+11) Decision Trees -> what if the relationship between the inputs and outputs is not a straight line? Completely different way of thinking: Decision Trees, where the model makes decisions by asking a sequence of questions, just like a human.
+12) Entropy -> Entropy measures, How mixed or uncertain the data is.
+13) Information Gain -> How much uncertainty did this split remove?
+14) Gini Impurity -> Some Decision Trees use Gini Impurity instead of Entropy.How likely we are to misclassify a randomly chosen sample if we guess according to the class distribution.
+15) DecisionTreeClassifier(
+                            max_depth=3
+                          ) --> The tree can only grow 3 levels deep.
+16) DecisionTreeClassifier(
+                            min_samples_split=4
+                          ) --> A node must contain at least 4 samples before it is allowed to split, This prevents the tree from making decisions based on very tiny groups.
+17) DecisionTreeClassifier(
+                            min_samples_leaf=2
+                          ) --> Every leaf must contain at least 2 samples, This avoids creating leaves that represent only one training example.
+18) 
