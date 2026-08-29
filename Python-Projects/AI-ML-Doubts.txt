@@ -46,4 +46,48 @@ AI/ML Doubts
 25) Hyperplane -> A Hyperplane is the boundary that separates different classes.
 26) Margin -> The distance between the separating boundary and the closest training points.
 27) Support Vectors -> The training points closest to the decision boundary.
-28) 
+28) Kernel Trick -> Actually transforming every point into a very high-dimensional space would be computationally expensive.
+                    The Kernel Trick allows SVM to compute the result as if the transformation had happened, without explicitly creating all the new dimensions.
+                    This makes SVM much more efficient.
+29) Kernel -> A Kernel is a mathematical function that measures similarity between data points while allowing SVM to learn complex boundaries.
+              Think of a kernel as a strategy for separating data, Different kernels work well for different types of problems.
+30) gamma -> How far the influence of a single training point extends.
+31) RBF -> Radial Basis Function,The RBF kernel is the default kernel in Scikit-learn.Because it works well for many real-world datasets without requiring you to specify the exact shape of the decision boundary.It creates highly flexible, non-linear decision regions.
+32) C  -> Penalty for classification errors
+33) gamma -> Shape and flexibility of the decision boundary
+34) KNN -> K-Nearest Neighbors("Lazy Learning" Algorithm)
+35) Distance Metric -> How close two data points are.
+36) Euclidean Distance -> Euclidean Distance is the straight-line distance between two points.
+37) Manhattan Distance -> Manhattan Distance measures movement along grid-like paths.
+38) Uniform vs Distance Weighting
+39) KD-Tree -> A KD-Tree is a data structure designed to organize points in a multi-dimensional space so that nearest-neighbor searches can often be performed more efficiently.
+                KNeighborsClassifier(
+                    algorithm="kd_tree"
+                )
+40) Ball Tree -> A Ball Tree organizes points using nested regions ("balls") in feature space.
+                KNeighborsClassifier(
+                    algorithm="ball_tree"
+                )
+41) KNN Pipeline:
+                Raw Data
+                  ↓
+                Clean Data
+                  ↓
+                Feature Selection
+                  ↓
+                Train/Test Split
+                  ↓
+                Feature Scaling
+                  ↓
+                Choose Distance Metric
+                  ↓
+                Choose K
+                  ↓
+                Cross Validation
+                  ↓
+                Hyperparameter Tuning
+                  ↓
+                Final Model
+                  ↓
+                Test Evaluation
+42)
