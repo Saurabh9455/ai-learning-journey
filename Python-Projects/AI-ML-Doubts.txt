@@ -90,4 +90,5 @@ AI/ML Doubts
                 Final Model
                   ↓
                 Test Evaluation
-42)
+42) Naive Bayes predicts a class by calculating how probable that class is given the observed features.
+43) Naive Bayes assumes: Features are conditionally independent given the class.
