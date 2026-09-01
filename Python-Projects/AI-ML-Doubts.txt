@@ -92,3 +92,13 @@ AI/ML Doubts
                 Test Evaluation
 42) Naive Bayes predicts a class by calculating how probable that class is given the observed features.
 43) Naive Bayes assumes: Features are conditionally independent given the class.
+44) stratify -> attempts to preserve the class proportions across the train and test sets.This is especially useful for imbalanced classification datasets.
+45) Naive Bayes doesn't ask "Which training examples are closest?" like KNN. It asks "Given these observations, which class is most probable?"
+46) Text Vectorization : Text -> Numerical Representation -> ML Algorithm
+47) Tokenization -> Tokenization means splitting text into smaller units called tokens.
+48) Vocabulary -> collection of unique words from documents.
+49) Bag of Words (BoW) -> Represent a document by counting how often each vocabulary word appears.
+50) vectorizer.fit_transform(documents) -> It combines:fit() -> Learn the vocabulary. and transform()-> Convert text into vectors.
+51) TF-IDF -> Term Frequency – Inverse Document Frequency => Important in a particular document but relatively uncommon across the entire collection.
+52) Term Frequency — TF -> Measures how often a term occurs in a document.
+53) Inverse Document Frequency — IDF -> Measures how uncommon a word is across documents.
